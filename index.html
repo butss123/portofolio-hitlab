@@ -1,113 +1,115 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <title>Portofolio Saya</title>
-</head>
-<body>
-
-    <h1>Hello World!</h1>
-
-    <p>
-        Hello World, saya Muhamad Rizky Ananda Siswoyo,
-        peserta Tech Class Web Dev 2026!
-    </p>
-
-</body>
-</html>
-
-<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio - Muhamad Rizky Ananda Siswoyo</title>
+  <title>Portfolio | Muhamad Rizky Ananda Siswoyo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="page">
 
-  <header>
-    <h1>Rizky Ananda</h1>
-    <nav>
-      <ul>
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang Saya</a></li>
-        <li><a href="#skill">Skill</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header class="topbar">
+      <a class="logo" href="#beranda">MUHAMAD RIZKY ANANDA SISWOYO</a>
+      <nav>
+        <a href="#beranda">BERANDA</a>
+        <a href="#tentang">TENTANG SAYA</a>
+        <a href="#skill">SKILL</a>
+        <a href="#proyek">PROYEK</a>
+        <a href="#kontak">KONTAK</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan tema terang" aria-pressed="false">☀️ Light Mode</button>
+    </header>
 
-  <main>
+    <main>
+      <section class="panel hero" id="beranda">
+        <div class="hero-left">
+          <h1>HI, IT'S <span>Rizky</span></h1>
+          <h2>I'm a <strong>Future Web Developer</strong></h2>
 
-    <section id="beranda">
-      <h2>Hi, I'm Muhamad Rizky Ananda Siswoyo</h2>
-      <p>Future Web Developer</p>
-      <img src="foto-profil.jpg" alt="Foto profil Muhamad Rizky Ananda Siswoyo" width="250">
-    </section>
+          <div class="about" id="tentang">
+            <h3 class="ribbon small-ribbon">TENTANG SAYA</h3>
+            <p>Halo, saya Muhamad Rizky Ananda Siswoyo, mahasiswa Sistem Informasi UIN Syarif Hidayatullah Jakarta. Saya bergabung di HITLAB Web Development untuk belajar membuat website dari dasar. Motivasi saya sederhana: ingin mampu mengubah ide menjadi produk digital yang bermanfaat dan memulai portofolio pertama saya.</p>
+          </div>
 
-    <section id="tentang">
-      <h2>Tentang Saya</h2>
-      <p>
-        Halo, saya Rizky, mahasiswa yang sedang belajar pengembangan web.
-        Saya bergabung di HITLAB Web Development untuk belajar membuat website
-        dari dasar. Motivasi saya sederhana: ingin mampu mengubah ide menjadi
-        produk digital yang bermanfaat dan memulai portofolio pertama saya.
-      </p>
-    </section>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
 
-    <section id="skill">
-      <h2>Skill</h2>
-      <table border="1">
-        <thead>
-          <tr>
-            <th>No</th>
-            <th>Nama Skill</th>
-            <th>Tingkat Kemahiran</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>1</td>
-            <td>HTML</td>
-            <td>Basic</td>
-          </tr>
-          <tr>
-            <td>2</td>
-            <td>Git &amp; GitHub</td>
-            <td>Basic</td>
-          </tr>
-          <tr>
-            <td>3</td>
-            <td>Microsoft Office</td>
-            <td>Intermediate</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+        <div class="hero-right">
+          <img src="avatar-rizky.jpg" alt="Foto Profil Rizky">
+        </div>
+      </section>
 
-    <section id="kontak">
-      <h2>Kontak</h2>
-      <form action="#" method="post">
-        <p>
-          <label for="nama">Nama:</label><br>
-          <input type="text" id="nama" name="nama" required>
-        </p>
-        <p>
-          <label for="email">Email:</label><br>
-          <input type="email" id="email" name="email" required>
-        </p>
-        <p>
-          <label for="pesan">Pesan:</label><br>
-          <textarea id="pesan" name="pesan" rows="5" cols="40" required></textarea>
-        </p>
-        <button type="submit">Submit</button>
-      </form>
-    </section>
+      <section class="panel skill-section" id="skill">
+        <h2 class="ribbon">SKILL</h2>
+        <div class="table-frame">
+          <table>
+            <thead>
+              <tr>
+                <th>NO</th>
+                <th>NAMA SKILL</th>
+                <th>TINGKAT KEMAHIRAN</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>HTML</td><td>Basic</td></tr>
+              <tr><td>2</td><td>Microsoft Excel</td><td>Intermediate</td></tr>
+              <tr><td>3</td><td>pengendali AI</td><td>Pro Banget</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Daftar skill dan tingkat kemahiran</p>
+      </section>
 
-  </main>
+      <section class="panel project-section" id="proyek">
+        <h2 class="ribbon">PROYEK</h2>
+        <div class="projects">
+          <article class="project-card">
+            <h3>Digital CV</h3>
+            <p>Halaman CV online dengan struktur HTML semantik, dibuat pada pertemuan kedua HITLAB.</p>
+            <a href="#kontak">Lihat Proyek</a>
+          </article>
+          <article class="project-card">
+            <h3>Landing Page Kopi</h3>
+            <p>Halaman promosi sederhana untuk kedai kopi dengan layout Flexbox dan tampilan responsif.</p>
+            <a href="#kontak">Lihat Proyek</a>
+          </article>
+          <article class="project-card">
+            <h3>Galeri Foto</h3>
+            <p>Galeri tiga kolom menggunakan CSS Grid yang berubah menjadi satu kolom di layar HP.</p>
+            <a href="#kontak">Lihat Proyek</a>
+          </article>
+        </div>
+      </section>
 
-  <footer>
-    <p>&copy; 2026 Muhamad Rizky Ananda Siswoyo. All rights reserved.</p>
-  </footer>
+      <section class="panel contact-section" id="kontak">
+        <h2 class="ribbon">HUBUNGI SAYA</h2>
+        <form class="contact-form" id="contactForm">
+          <label for="nama">NAMA</label>
+          <input id="nama" name="Nama" type="text" placeholder="Nama lengkap" required>
 
+          <label for="email">EMAIL</label>
+          <input id="email" name="Email" type="email" placeholder="nama@email.com" required>
+
+          <label for="pesan">PESAN</label>
+          <textarea id="pesan" name="Pesan" placeholder="Tulis pesanmu di sini" required></textarea>
+
+          <button type="submit">SUBMIT</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>© 2026 Muhamad Rizky Ananda Siswoyo</footer>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
